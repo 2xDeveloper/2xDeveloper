@@ -21,13 +21,13 @@ Computer science student in the San Francisco Bay Area. I build whole products: 
     <td width="50%" valign="top">
       <a href="https://github.com/2xDeveloper/wall-mapper"><img src="pictures/wall-mapper.jpg" alt="The editor with fire playing around a door, a window and a clock"></a><br>
       <b><a href="https://github.com/2xDeveloper/wall-mapper">Wall Mapper</a></b><br>
-      Turns a normal projector and a wall into a light show, with your phone as the remote.<br>
+      Turns a normal projector and a wall into a light show, with your phone as the remote. <a href="https://2xdeveloper.github.io/wall-mapper/">Try it live</a>.<br>
       <sub>JavaScript, WebGL2, GLSL, Python</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/2xDeveloper/swapshop"><img src="pictures/swapshop.jpg" alt="The editor while the words on a shop sign are changed"></a><br>
       <b><a href="https://github.com/2xDeveloper/swapshop">SwapShop</a></b><br>
-      Changes the words in a photo and matches the font, the angle and the light.<br>
+      Changes the words in a photo and matches the font, the angle and the light. <a href="https://2xdeveloper.github.io/swapshop/">Try it live</a>.<br>
       <sub>JavaScript, HTML canvas</sub>
     </td>
   </tr>
