@@ -1,6 +1,9 @@
 # Jacob Ferreira
 
-Computer science student in the San Francisco Bay Area. I build whole products: the firmware, the iPhone app, the server and the 3D-printed case. Coding since 2018. Looking for an internship or part-time work.
+Computer science student in the San Francisco Bay Area. I build whole products: the firmware, the iPhone app, the server and the 3D-printed case. Coding since 2018.
+
+**Into:** AI and voice assistants, robotics, embedded hardware, computer vision and iPhone apps.<br>
+**Reach me:** [LinkedIn](https://www.linkedin.com/in/jacob-ferreira-2b700a258) or [Instagram](https://instagram.com/jacobferr). Open to internships, part-time work and projects.
 
 <table>
   <tr>
